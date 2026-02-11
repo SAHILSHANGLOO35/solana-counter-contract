@@ -1,0 +1,9 @@
+C:\Users\Sahil Shangloo\Desktop\IllegalStuff\rust\week-31-sol-counter\target\debug\deps\five8-b903d38ada86dfa6.d: C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\lib.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\decode.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\encode.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\unlikely.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\../README.md
+
+C:\Users\Sahil Shangloo\Desktop\IllegalStuff\rust\week-31-sol-counter\target\debug\deps\libfive8-b903d38ada86dfa6.rmeta: C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\lib.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\decode.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\encode.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\unlikely.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\../README.md
+
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\lib.rs:
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\decode.rs:
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\encode.rs:
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\unlikely.rs:
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\five8-1.0.0\src\../README.md:

@@ -1,0 +1,12 @@
+C:\Users\Sahil Shangloo\Desktop\IllegalStuff\rust\week-31-sol-counter\target\debug\deps\serde-7ce5fb75058c7008.d: C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs C:\Users\Sahil\ Shangloo\Desktop\IllegalStuff\rust\week-31-sol-counter\target\debug\build\serde-ec5d43ba83c91941\out/private.rs
+
+C:\Users\Sahil Shangloo\Desktop\IllegalStuff\rust\week-31-sol-counter\target\debug\deps\libserde-7ce5fb75058c7008.rmeta: C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs C:\Users\Sahil\ Shangloo\Desktop\IllegalStuff\rust\week-31-sol-counter\target\debug\build\serde-ec5d43ba83c91941\out/private.rs
+
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs:
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs:
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs:
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs:
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs:
+C:\Users\Sahil\ Shangloo\Desktop\IllegalStuff\rust\week-31-sol-counter\target\debug\build\serde-ec5d43ba83c91941\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\Sahil Shangloo\\Desktop\\IllegalStuff\\rust\\week-31-sol-counter\\target\\debug\\build\\serde-ec5d43ba83c91941\\out

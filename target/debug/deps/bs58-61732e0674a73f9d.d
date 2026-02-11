@@ -1,0 +1,10 @@
+C:\Users\Sahil Shangloo\Desktop\IllegalStuff\rust\week-31-sol-counter\target\debug\deps\bs58-61732e0674a73f9d.d: C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\lib.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\alphabet.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\decode.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\encode.rs
+
+C:\Users\Sahil Shangloo\Desktop\IllegalStuff\rust\week-31-sol-counter\target\debug\deps\libbs58-61732e0674a73f9d.rlib: C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\lib.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\alphabet.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\decode.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\encode.rs
+
+C:\Users\Sahil Shangloo\Desktop\IllegalStuff\rust\week-31-sol-counter\target\debug\deps\libbs58-61732e0674a73f9d.rmeta: C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\lib.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\alphabet.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\decode.rs C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\encode.rs
+
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\lib.rs:
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\alphabet.rs:
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\decode.rs:
+C:\Users\Sahil\ Shangloo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bs58-0.5.1\src\encode.rs:
